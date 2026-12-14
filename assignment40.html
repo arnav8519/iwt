@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <section class="container">
+            <div class="parent">
+                <div class="attendance">Attendance</div>
+                <div class="marks">Marks</div>
+            </div>
+            <div class="assignments">Assignments</div>
+            <div class="timetable">Timetable</div>
+        </section>
+    </body>
+    <style>
+        section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            background-color: lightgrey;
+            padding: 1rem;
+        }
+        .parent {
+            border: 4px orange solid;
+            background-color: lightyellow;
+            /*display: contents;*/
+        }
+        div:not(.parent) {
+            height: 20vh;
+            margin: 4px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: skyblue;
+            border: 2px solid blue;
+        }
+        .timetable {
+            display: none !important;
+        }
+    </style>
+</html>

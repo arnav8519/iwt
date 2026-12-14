@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Assignment 20</title>
+    </head>
+    <style>
+        html,
+        body {
+            blackground-color: #f4f4f4;
+            display: grid;
+
+            place-items: center;
+        }
+        body > div {
+            display: grid;
+            place-items: center;
+            padding: 1rem;
+            border-radius: 0.975rem;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+
+            h1 {
+                color: #4caf50;
+            }
+            label {
+                font-weight: 500;
+                width: 103%;
+                text-align: left;
+                margin-top: 0.5rem;
+            }
+            input {
+                border-radius: 0.175rem;
+                width: 100%;
+                padding: 0.3rem;
+                outline: none;
+                border: 1px solid lightgray;
+            }
+            select {
+                border-radius: 0.175rem;
+                width: 102%;
+                padding: 0.3rem;
+                outline: none;
+                border: 1px solid lightgray;
+                background-color: white;
+                margin-bottom: 0.5rem;
+            }
+            button {
+                width: 102%;
+                padding: 0.4rem;
+                color: white;
+                background: #4caf50;
+                border-radius: 0.375rem;
+                outline: none;
+                border: 1px solid #4caf50;
+                margin-top: 0.1rem;
+            }
+        }
+    </style>
+    <body>
+        <div>
+            <h1>Registration Form</h1>
+            <label for="first_name">First Name:</label>
+            <input type="text" name="first_name" id="first_name" />
+            <label for="last_name">Last Name:</label>
+            <input type="text" name="last_name" id="last_name" />
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" />
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" />
+            <label for="retype_password">Retype Password:</label>
+            <input
+                type="password"
+                name="retype_password"
+                id="retype_password"
+            />
+            <label for="contact">Contact:</label>
+            <input type="tel" pattern="[0-9]{10}" name="contact" id="contact" />
+            <label for="gender">Gender:</label>
+            <select name="gender" id="gender">
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+            <button>Submit</button>
+        </div>
+    </body>
+</html>

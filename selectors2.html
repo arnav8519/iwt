@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Selectors 2</title>
+    </head>
+    <body>
+        <h1 id="hovr">Hover me</h1>
+        <input type="text" placeholder="Enter name..." />
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odit
+            facere, necessitatibus similique cupiditate, beatae, voluptas
+            suscipit velit ducimus illo provident exercitationem tempora alias
+            repellendus! Doloremque inventore eius vitae neque! Architecto.
+        </p>
+
+        <ul>
+            <li class="first">Apple</li>
+            <li>Banana</li>
+            <li>Mango</li>
+            <li>Orange</li>
+        </ul>
+
+
+        <h2>Example 1: Paragraphs</h2>
+        <p>Paragraph 1 immediately after h2.</p>
+        <p>Paragraph 2 after another paragraph.</p>
+    </body>
+
+    <style>
+        #hovr {
+            font-size: 4rem;
+        }
+
+        /*Pseudo class */
+        #hovr:hover {
+            background-color: #ffa500;
+            font-weight: 700;
+        }
+
+        /*Attribute selector */
+        input[placeholder*="name"] {
+            font-weight: 900;
+            font-size: 4rem;
+        }
+
+        /*Psedo element */
+        p::first-letter {
+            color: red;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /*General sibling */
+        .first ~ li {
+            color: aqua;
+        }
+
+        /*Adjacent Sibling Selector:*/
+
+        h2 + p {
+        color: red;
+        }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+        </style>
+</html>

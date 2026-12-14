@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Selectors</title>
+    </head>
+    <body>
+        <h1>Selectors</h1>
+
+        <p>Element / Type Selector</p>
+        <p id="id">ID Selector</p>
+        <p class="class">Class Selector</p>
+        <div>Universal Selector</div>
+        <h2>Grouping Selector</h2>
+        <p>Grouping Selector</p>
+        <div>
+            <p>Descendant Selector</p>
+        </div>
+        <div class="parent">
+            <p>Child Selector</p>
+            <section><p>Not a direct child</p></section>
+        </div>
+        <h3>Adjacent Sibling Selector</h3>
+        <p>Adjacent sibling</p>
+        <h3>General Sibling Selector</h3>
+        <span>General sibling</span>
+        <p>General sibling</p>
+        <label for="text">Attribute Selector</label>
+        <input id="text" type="text" value="Attribute Selector" />
+        <p><a href="#">Pseudo-class Selector</a></p>
+        <p class="first-line">
+            Pseudo-element Selector: this first line is styled.
+        </p>
+    </body>
+    <style>
+        /* Element / Type Selector */
+        p {
+            color: #ffa500;
+        }
+
+        /* ID Selector */
+        #id {
+            color: #e91e63;
+        }
+
+        /* Class Selector */
+        .class {
+            color: #4caf50;
+        }
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Grouping Selector */
+        h1,
+        p {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Descendant Selector */
+        div p {
+            background-color: #fff3cd;
+        }
+
+        /* Child Selector */
+        .parent > p {
+            border: 2px solid #2196f3;
+        }
+
+        /* Adjacent Sibling Selector */
+        h3 + p {
+            color: #9c27b0;
+        }
+
+        /* General Sibling Selector */
+        h3 ~ p {
+            text-decoration: underline;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid #009688;
+        }
+
+        /* Pseudo-class Selector */
+        a:hover {
+            color: #f44336;
+        }
+
+        /* Pseudo-element Selector */
+        .first-line::first-line {
+            font-weight: bold;
+            color: #795548;
+        }
+    </style>
+</html>

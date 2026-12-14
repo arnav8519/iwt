@@ -1,0 +1,11 @@
+h1 {
+    font-size: 10vh;
+    font-weight: 699;
+    text-align: center;
+    text-decoration: underline;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: aliceblue;
+}

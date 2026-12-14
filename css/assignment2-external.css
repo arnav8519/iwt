@@ -1,0 +1,12 @@
+table {
+    text-align: center;
+    font-size: 4vw;
+    border: 0.1em black solid;
+}
+thead {
+    background-color: powderblue;
+    color: darkorange;
+}
+th, td {
+    border: 0.1em black solid;
+}

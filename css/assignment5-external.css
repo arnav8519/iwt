@@ -1,0 +1,17 @@
+body {
+    background-color: cornsilk;
+}
+
+h1 {
+    text-align: center;
+    color: orangered;
+}
+
+strong {
+    background-color: lime;
+    color: slateblue;
+}
+
+p:last-of-type {
+    font-size: 2rem;
+}

@@ -1,0 +1,14 @@
+body {
+    text-align: center;
+    background-color: whitesmoke;
+}
+h1 {
+    color: black;
+}
+p {
+    color: mediumvioletred;
+    font-size: 2rem;
+}
+ul {
+    color: sandybrown;
+}

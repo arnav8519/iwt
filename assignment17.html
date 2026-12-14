@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Assignment 17</title>
+</head>
+<body>
+
+    <form action="/">
+
+        <h1>Student Registration Form</h1>
+        <p>Please complete all required fields in the form below.</p>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <div>
+                <div>
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                    <span>(required)</span>
+                </div>
+                <div>
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" placeholder="dd-mm-yyyy" required>
+                    <span>(required)</span>
+                </div>
+            </div>
+
+            <div>
+                <div>
+                    <label for="rollNo">Roll Number:</label>
+                    <input type="text" id="rollNo" name="rollNo" placeholder="e.g. CS001" required>
+                    <span>(required)</span>
+                </div>
+                <div>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="10-digit phone number" pattern="[0-9]{10}" required>
+                    <span>(required)</span>
+                </div>
+            </div>
+
+            <div>
+                <div>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                    <span>(required)</span>
+                </div>
+                <div>
+                    <label for="gender">Gender:</label>
+                    <input type="text" id="gender" name="gender" placeholder="Male / Female / Other" required>
+                    <span>(required)</span>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <h2>Address Information</h2>
+
+            <div>
+                <label for="addr1">Address Line 1:</label>
+                <input type="text" id="addr1" name="addr1" placeholder="House/Flat no. , Street" required>
+                <span>(required)</span>
+            </div>
+
+            <div>
+                <label for="addr2">Address Line 2:</label>
+                <input type="text" id="addr2" name="addr2" placeholder="Area / Locality">
+                <span>(optional)</span>
+            </div>
+
+            <div>
+                <div>
+                    <label for="city">City:</label>
+                    <input type="text" id="city" name="city" placeholder="City name" required>
+                    <span>(required)</span>
+                </div>
+                <div>
+                    <label for="state">State:</label>
+                    <input type="text" id="state" name="state" placeholder="State name" required>
+                    <span>(required)</span>
+                </div>
+            </div>
+
+            <div>
+                <div>
+                    <label for="pin">PIN Code:</label>
+                    <input type="text" id="pin" name="pin" placeholder="6-digit PIN" pattern="[0-9]{6}" required>
+                    <span>(required)</span>
+                </div>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <h2>Additional Information</h2>
+
+            <div>
+                <div>
+                    <label for="course">Course:</label>
+                    <input type="text" id="course" name="course" placeholder="B.Tech / B.Pharm / MCA / Others" required>
+                    <span>(required)</span>
+                </div>
+                <div>
+                    <label for="department">Department:</label>
+                    <input type="text" id="department" name="department" placeholder="CSE / ECE / ME / Others" required>
+                    <span>(required)</span>
+                </div>
+            </div>
+
+            <div>
+                <div>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Min 8 characters" minlength="8" required>
+                    <span>(required, type="password")</span>
+                </div>
+                <div>
+                    <label for="hobbies">Hobbies:</label>
+                    <input type="text" id="hobbies" name="hobbies" placeholder="e.g. Reading, Music, Sports" maxlength="50">
+                    <span>(optional, maxlength="50")</span>
+                </div>
+            </div>
+        </fieldset>
+
+        <div>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the terms and conditions. (required)</label>
+        </div>
+
+        <div>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+
+    </form>
+
+</body>
+</html>
